@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Bank - Send Money</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 font-sans">
+    <!-- Same Nav -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <div class="bg-indigo-600 p-2 rounded-lg">
+                            <i class="fas fa-vault text-white text-xl"></i>
+                        </div>
+                        <span class="ml-3 text-xl font-bold text-slate-800">NexusBank</span>
+                    </div>
+                    <div class="hidden sm:ml-10 sm:flex sm:space-x-8">
+                        <a href="index.html" class="border-transparent text-slate-500 hover:text-slate-700 hover:border-slate-300 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Dashboard</a>
+                        <a href="transactions.html" class="border-transparent text-slate-500 hover:text-slate-700 hover:border-slate-300 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Transactions</a>
+                        <a href="transfer.html" class="border-indigo-500 text-slate-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Transfer</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-8">
+            <h1 class="text-2xl font-bold text-slate-800">Transfer Funds</h1>
+            <p class="text-slate-500 text-sm">Move money between accounts or send to someone new.</p>
+        </div>
+
+        <!-- Transfer Form -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 md:p-8">
+            <form class="space-y-6">
+                <!-- Quick Contacts -->
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-3">Quick Send</label>
+                    <div class="flex space-x-4 overflow-x-auto pb-2">
+                        <button type="button" class="flex-shrink-0 flex flex-col items-center">
+                            <div class="w-12 h-12 rounded-full border-2 border-dashed border-slate-300 flex items-center justify-center text-slate-400 mb-1 hover:border-indigo-500 hover:text-indigo-500">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                            <span class="text-xs text-slate-500 font-medium">Add New</span>
+                        </button>
+                        <button type="button" class="flex-shrink-0 flex flex-col items-center">
+                            <img src="https://ui-avatars.com/api/?name=Sarah+J" class="w-12 h-12 rounded-full mb-1">
+                            <span class="text-xs text-slate-500 font-medium">Sarah J.</span>
+                        </button>
+                        <button type="button" class="flex-shrink-0 flex flex-col items-center">
+                            <img src="https://ui-avatars.com/api/?name=Mike+R" class="w-12 h-12 rounded-full mb-1">
+                            <span class="text-xs text-slate-500 font-medium">Mike R.</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">From Account</label>
+                        <select class="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+                            <option>Main Savings (***8842)</option>
+                            <option>Checking Account (***1234)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">To Account/Email</label>
+                        <input type="text" placeholder="Account number or email" class="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Amount ($)</label>
+                    <input type="number" placeholder="0.00" class="w-full px-4 py-4 text-2xl font-bold border border-slate-200 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none text-center">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Note (Optional)</label>
+                    <textarea class="w-full px-4 py-2 border border-slate-200 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none" rows="2"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl transition shadow-lg shadow-indigo-100">
+                    Send Money Now
+                </button>
+            </form>
+        </div>
+
+        <p class="text-center text-xs text-slate-400 mt-6">
+            <i class="fas fa-lock mr-1"></i> Transactions are secured by 256-bit encryption.
+        </p>
+    </main>
+</body>
+</html>
